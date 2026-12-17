@@ -1,0 +1,241 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - img "Lumin" [ref=e7]
+        - generic [ref=e8]:
+          - paragraph [ref=e9]: Admin Portal
+          - heading "Edit Prospect" [level=1] [ref=e10]
+          - paragraph [ref=e11]: A person stays a Prospect until they are converted to a Recruit.
+      - generic [ref=e12]:
+        - button "Notifications" [ref=e14]:
+          - img [ref=e15]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - paragraph [ref=e19]: Lalitha Chirravuri
+            - paragraph [ref=e20]: Sales Manager
+          - generic [ref=e21]: LC
+          - button "Logout" [active] [ref=e22]
+    - navigation [ref=e23]:
+      - generic [ref=e24]:
+        - button "Add Recruit" [ref=e25]:
+          - img [ref=e26]
+          - text: Add Recruit
+        - link "Pipeline" [ref=e28] [cursor=pointer]:
+          - /url: /salesmgr/dashboard
+          - img [ref=e29]
+          - text: Pipeline
+  - main [ref=e31]:
+    - button "Back" [ref=e33]:
+      - img [ref=e34]
+      - text: Back
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - img [ref=e40]
+          - generic [ref=e42]:
+            - heading "Edit Prospect" [level=2] [ref=e43]
+            - paragraph [ref=e44]: A person stays a Prospect until they are converted to a Recruit.
+        - group [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: First Name *
+              - textbox "First Name *" [ref=e49]:
+                - /placeholder: John
+                - text: Vidya
+            - generic [ref=e50]:
+              - generic [ref=e51]: Middle Initial
+              - textbox "Middle Initial" [ref=e52]:
+                - /placeholder: A
+              - paragraph [ref=e53]: Optional — used for back-office allocation of their Lumin email
+            - generic [ref=e54]:
+              - generic [ref=e55]: Last Name *
+              - textbox "Last Name *" [ref=e56]:
+                - /placeholder: Doe
+                - text: Balan
+            - generic [ref=e57]:
+              - generic [ref=e58]: Goes By
+              - textbox "Goes By" [ref=e59]:
+                - /placeholder: Leave blank if same as first name
+              - paragraph [ref=e60]: If they use a different name professionally — Robert who goes by Bob
+            - generic [ref=e61]:
+              - generic [ref=e62]: Personal Email *
+              - textbox "Personal Email *" [ref=e63]:
+                - /placeholder: john@personal.com
+                - text: soundarya.lalithac20@gmail.com
+            - generic [ref=e64]:
+              - generic [ref=e65]: Cell Phone *
+              - textbox "Cell Phone *" [ref=e66]:
+                - /placeholder: (555) 010-1234
+                - text: (878) 098-9898
+            - generic [ref=e67]:
+              - generic [ref=e68]: Referred By *
+              - textbox "Referred By *" [ref=e70]:
+                - /placeholder: Person who referred them
+                - text: Lalitha
+            - generic [ref=e71]:
+              - generic [ref=e72]: Current Employer *
+              - textbox "Current Employer *" [ref=e74]:
+                - /placeholder: Where they work now
+                - text: SLC LLC
+            - generic [ref=e75]:
+              - generic [ref=e76]: Supervisor Name
+              - combobox "Supervisor Name" [ref=e77]:
+                - option "Select a branch manager..."
+                - option "admin test"
+                - option "Andrew Kayes"
+                - option "Anika Sinclair"
+                - option "Auston Davis"
+                - option "Caleb Ashworth"
+                - option "Clara Dubois"
+                - option "Cody Rodgers"
+                - option "Daniel Michael"
+                - option "Devon Castellanos"
+                - option "Dom Nguyen"
+                - option "Dona Dinescu"
+                - option "Jason Chin"
+                - option "Jose Pacheco"
+                - option "Kevin Pham"
+                - option "Lalitha Chirravuri" [selected]
+                - option "Leo Tario"
+                - option "Marin Delgado"
+                - option "Mccain Duong"
+                - option "Michael Vera"
+                - option "Moe Sefati"
+                - option "Mohammad Ekhmies"
+                - option "Naomi Bridger"
+                - option "Nick Wong"
+                - option "Phil Braun"
+                - option "Randy Choi"
+                - option "Sales Test"
+                - option "Sean Rosner"
+                - option "Tom Filipcik"
+                - option "Venkat Pentakota"
+            - generic [ref=e78]:
+              - generic [ref=e79]: Split
+              - combobox "Split" [ref=e80]:
+                - option "Select..."
+                - option "80%"
+                - option "85%"
+                - option "90%" [selected]
+              - paragraph [ref=e81]: Optional now — needed to convert to a recruit
+            - generic [ref=e82]:
+              - generic [ref=e83]: "NMLS #"
+              - 'textbox "NMLS #" [ref=e84]':
+                - /placeholder: Digits only
+            - generic [ref=e85]:
+              - generic [ref=e86]: CA DRE License
+              - combobox "CA DRE License" [ref=e87]:
+                - option "Select..." [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=e88]:
+              - generic [ref=e89]: Recruiter
+              - combobox "Recruiter" [ref=e90]:
+                - option "Select..." [selected]
+                - option "admin test"
+                - option "Andrew Kayes"
+                - option "Anika Sinclair"
+                - option "Auston Davis"
+                - option "Caleb Ashworth"
+                - option "Clara Dubois"
+                - option "Cody Rodgers"
+                - option "Daniel Michael"
+                - option "Devon Castellanos"
+                - option "Dom Nguyen"
+                - option "Dona Dinescu"
+                - option "Jason Chin"
+                - option "Jose Pacheco"
+                - option "Kevin Pham"
+                - option "Lalitha Chirravuri"
+                - option "Leo Tario"
+                - option "Marin Delgado"
+                - option "Mccain Duong"
+                - option "Michael Vera"
+                - option "Moe Sefati"
+                - option "Mohammad Ekhmies"
+                - option "Naomi Bridger"
+                - option "Nick Wong"
+                - option "Phil Braun"
+                - option "Randy Choi"
+                - option "Sales Test"
+                - option "Sean Rosner"
+                - option "Tom Filipcik"
+                - option "Venkat Pentakota"
+            - generic [ref=e91]:
+              - generic [ref=e92]: Has EIN?
+              - combobox "Has EIN?" [ref=e93]:
+                - option "Select..."
+                - option "Yes" [selected]
+                - option "No"
+              - paragraph [ref=e94]: Optional now — needed to convert to a recruit
+            - generic [ref=e95]:
+              - generic [ref=e96]: EIN
+              - textbox "EIN" [ref=e97]:
+                - /placeholder: 12-3456789
+                - text: 67-1234567
+              - paragraph [ref=e98]: Numbers only — formats as XX-XXXXXXX
+          - generic [ref=e99]:
+            - generic [ref=e100]: States to Sponsor
+            - combobox "States to Sponsor" [ref=e101]:
+              - option "Add a state..." [selected]
+              - option "Alabama"
+              - option "Arizona"
+              - option "Colorado"
+              - option "Idaho"
+              - option "Indiana"
+              - option "Illinois"
+              - option "Florida"
+              - option "Kansas"
+              - option "Maryland"
+              - option "Michigan"
+              - option "Nevada"
+              - option "New Mexico"
+              - option "Ohio"
+              - option "Oregon"
+              - option "Pennsylvania"
+              - option "Tennessee"
+              - option "Texas"
+              - option "Utah"
+              - option "Virginia"
+              - option "Washington"
+              - option "Wyoming"
+            - generic [ref=e103]:
+              - generic [ref=e104]: CA
+              - button "Licensed" [ref=e105]
+              - button "Remove CA" [ref=e106]:
+                - img [ref=e107]
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - generic [ref=e112]: Next
+              - generic [ref=e113]: Ready to convert
+            - paragraph [ref=e114]: Converting makes them a Recruit and sends their Commitment invite.
+          - generic [ref=e115]:
+            - button "Save changes" [ref=e116]
+            - button "Convert to Recruit" [ref=e117]
+            - generic [ref=e118]:
+              - generic [ref=e119]: ✓ EIN
+              - generic [ref=e120]: ✓ Split
+              - generic [ref=e121]: ✓ States
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Stopped progressing?" [level=3] [ref=e124]
+          - paragraph [ref=e125]: Record why and hide them from the pipeline. They keep the stage they stopped at and can be reactivated.
+        - button "Mark as dropped" [ref=e126]:
+          - img [ref=e127]
+          - text: Mark as dropped
+      - generic [ref=e129]:
+        - generic [ref=e131]:
+          - heading "Notes" [level=3] [ref=e132]
+          - paragraph [ref=e133]: One thread from first contact onward — it follows them through every stage
+        - generic [ref=e134]:
+          - generic [ref=e136]:
+            - textbox "Add a note… use @ to tag someone" [ref=e138]
+            - button "Add note" [disabled] [ref=e140]
+          - button "0 notes" [ref=e142]:
+            - img [ref=e143]
+```

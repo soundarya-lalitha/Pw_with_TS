@@ -3,10 +3,12 @@
     "playwright-test": {
       "type": "stdio",
       "command": "npx",
-      "args": [
+      "args": 
+      ["@playwright/mcp@latest"]
+      /* [
         "playwright",
-        "run-test-mcp-server"
-      ]
+        "run-test-mcp-server" ]
+       */
     }
   },
   "inputs": []
