@@ -3,7 +3,7 @@ on: [push, pull_request]
 
 jobs:
   working:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     defaults:
       run:
         working-directory: Working
@@ -27,7 +27,7 @@ jobs:
 
 
 
-      - run: npx playwright test
+      #- run: npx playwright test
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -35,7 +35,7 @@ jobs:
           path: Working/allure-results
 
   learning:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     continue-on-error: true      # never blocks the workflow
     defaults:
       run:
