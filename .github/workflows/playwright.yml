@@ -18,16 +18,17 @@ jobs:
       - run: npx playwright install --with-deps chromium
 
 
-      - name: Run Prospect script
-        run: npx playwright test tests/e2e/Prospect.spec.ts --project=chrome
+      #- name: Run Prospect script
+       # run: npx playwright test tests/e2e/Prospect.spec.ts --project=chrome
 
-      - name: Run ConvertToRecruit script
-        if: success() || failure()          # runs even if the Prospect step failed
-        run: npx playwright test tests/e2e/ConvertToRecruit.spec.ts --project=chrome
+      #- name: Run ConvertToRecruit script
+      #  if: success() || failure()          # runs even if the Prospect step failed
+       # run: npx playwright test tests/e2e/ConvertToRecruit.spec.ts --project=chrome
+        #- run: npx playwright test
 
-
-
-      #- run: npx playwright test
+      - name: Run sanity tests
+        run: npx playwright test --grep @sanity --project=chrome
+     
       - uses: actions/upload-artifact@v4
         if: always()
         with:

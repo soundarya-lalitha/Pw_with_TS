@@ -6,7 +6,7 @@ import * as allure from 'allure-js-commons';
 const recruitTestData = getTestData('testdata.xlsx', 'ProspectAdd');
 
 for (const data of recruitTestData) {
-  test.describe(`[${data.TestCaseID}] prospect creation`, () => {
+  test.describe(`[${data.TestCaseID}] prospect creation`,{ tag: ['@sanity', '@smoke'] },() => {
     let recruitPage: RecruitPageObject;
 
     test.beforeEach(async ({ page }) => {
@@ -23,7 +23,7 @@ for (const data of recruitTestData) {
       });
     });
 
-    test('creates a new prospect', async () => {
+    test('creates a new prospect',async () => {
       await allure.label('ALLURE_ID', String(data.TestCaseID));
       await allure.feature('Recruit');
       await allure.story('Create a new prospect using Add ProspectAdd data sheet');

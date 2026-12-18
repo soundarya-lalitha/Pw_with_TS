@@ -7,7 +7,7 @@ const conversionTestData = getTestData('testdata.xlsx', 'Convert');
 
 for (const data of conversionTestData) {
 
-  test.describe(`[${data.TestCaseID}] prospect conversion`, () => {
+  test.describe(`[${data.TestCaseID}] prospect conversion`,{ tag: ['@sanity', '@smoke'] }, () => {
     let recruitPage: RecruitPageObject;
 
     test.beforeEach(async ({ page }) => {
@@ -25,7 +25,7 @@ for (const data of conversionTestData) {
     });
 
     // Verifies the prospect is already converted to Recruit
-    test('converts a prospect to a recruit:', async () => {
+    test('converts a prospect to a recruit:' ,async () => {
       await allure.label('ALLURE_ID', String(data.TestCaseID));
       await allure.feature('Recruit');
       await allure.story('Convert a prospect to a recruit using Convert sheet data');
