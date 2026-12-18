@@ -1,3 +1,0 @@
-Before part of  fixture1
-This is my test using fixture1
-After part of  fixture1
