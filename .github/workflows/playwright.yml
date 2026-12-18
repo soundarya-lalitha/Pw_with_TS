@@ -26,6 +26,9 @@ jobs:
        # run: npx playwright test tests/e2e/ConvertToRecruit.spec.ts --project=chrome
         #- run: npx playwright test
 
+      - name: Clean old results
+        run: rm -rf allure-results allure-report test-results
+
       - name: Run sanity tests
         run: npx playwright test --grep @sanity --project=chrome
      

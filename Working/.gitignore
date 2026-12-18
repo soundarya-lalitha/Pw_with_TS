@@ -1,0 +1,18 @@
+allure-results/
+allure-report/
+playwright-report/
+test-results/
+node_modules/
+/playwright-report/
+/playwright-report1/
+/allure-results/
+/allure-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+Training/
+
+# Environment files
+.env
+.env.*
+!.env.example
