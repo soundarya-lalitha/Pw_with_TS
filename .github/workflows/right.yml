@@ -12,9 +12,9 @@ jobs:
     timeout-minutes: 45
     env:
       CI: "true"                                  # makes config run headless
-      APP_URL: ${{ vars.APP_URL }}                # falls back to the default in playwright.config.ts if empty
-      API_BASE_URL: ${{ vars.API_BASE_URL }}
-      API_KEY: ${{ secrets.API_KEY }}
+     # //APP_URL: ${{ vars.APP_URL }}                # falls back to the default in playwright.config.ts if empty
+     # //API_BASE_URL: ${{ vars.API_BASE_URL }}
+     #// API_KEY: ${{ secrets.API_KEY }}
       # Add any other variables your .env provides (login user/password etc.) as repo secrets:
       # TEST_USERNAME: ${{ secrets.TEST_USERNAME }}
       # TEST_PASSWORD: ${{ secrets.TEST_PASSWORD }}

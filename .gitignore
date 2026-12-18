@@ -10,6 +10,12 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 Training/
+Working/allure-results/
+Working/allure-report/
+Working/playwright-report/
+Working/playwright-report1/
+
+
 
 
 # Environment files
